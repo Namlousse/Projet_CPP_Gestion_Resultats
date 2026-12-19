@@ -1,0 +1,14 @@
+# Compiled Object files
+*.o
+*.obj
+*.exe
+*.out
+build/
+bin/
+
+# IDE folders
+.vscode/
+.idea/
+*.cbp
+*.layout
+*.depend
