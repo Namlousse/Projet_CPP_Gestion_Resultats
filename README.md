@@ -5,10 +5,10 @@
 - `src/` : fichiers source (`.cpp`)
 
 ## Repartition
-- **Membre 1** : `Personne`, `Etudiant`, `Enseignant`
-- **Membre 2** : `Matiere`, `GroupeModule`, `Groupe`, `Note`
-- **Membre 3** : `GestionResultats` (calculs des moyennes, resultat, mention)
-- **Membre 4** : `main.cpp`, menu console, CRUD et affichage du PV
+- **Membre 1: Aymen Rajhi** : `Personne`, `Etudiant`, `Enseignant`
+- **Membre 2: Malek Ayachi** : `Matiere`, `GroupeModule`, `Groupe`, `Note`
+- **Membre 3 :Elyes Ben Romdhane** : `GestionResultats` (calculs des moyennes, resultat, mention)
+- **Membre 4 : Mohamed Yassine Mejri** : `main.cpp`, menu console, CRUD et affichage du PV
 
 ## Compilation (avec g++)
 ```bash
