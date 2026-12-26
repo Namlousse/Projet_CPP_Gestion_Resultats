@@ -13,17 +13,17 @@ private:
     vector<Matiere> matieres;
 public:
     GroupeModule();
-    GroupeModule(string idGM, string nomGM, double coefGM, vector<Matiere> matieres);
+    GroupeModule(string, string, double, vector<Matiere>);
     string getIdGM() const;
     string getNomGM() const;
     double getCoefGM() const;
     vector<Matiere> getMatieres() const;
-    void setIdGM(string idGM);
-    void setNomGM(string nomGM);
-    void setCoefGM(double coefGM);
+    void setIdGM(string);
+    void setNomGM(string);
+    void setCoefGM(double);
 
-    void setMatieres(vector<Matiere> matieres);
-    void ajouterMatiere(Matiere m);
+    void setMatieres(vector<Matiere>);
+    void ajouterMatiere(Matiere);
     friend ostream& operator<<(ostream& os, const GroupeModule& gm);
 };
 #endif
