@@ -15,6 +15,7 @@ private:
 
 public:
     GestionResultats();
+    explicit GestionResultats(const std::vector<Note>& notes);
 
     // Membre 3 : Calculs
     double moyenneMatiere(int numInscription, const std::string& idMatiere) const;

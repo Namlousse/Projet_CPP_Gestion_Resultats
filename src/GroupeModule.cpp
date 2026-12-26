@@ -1,3 +1,4 @@
+#include "GroupeModule.h"
 #include <string>
 #include <vector>
 #include <iostream>
