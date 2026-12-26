@@ -1,32 +1,25 @@
 #ifndef MATIERE_H
 #define MATIERE_H
-
-#include <iostream>
 #include <string>
+#include <iostream>
+using namespace std;
 
 class Matiere {
 private:
-    std::string idMatiere;
-    std::string nomMatiere;
+    string idMatiere, nomMatiere;
     double coef;
     int idEnseignant;
-
 public:
     Matiere();
-    Matiere(const std::string& idMatiere, const std::string& nomMatiere,
-            double coef, int idEnseignant);
-
-    std::string getIdMatiere() const;
-    std::string getNomMatiere() const;
+    Matiere(string, string, double, int);
+    string getIdMatiere() const;
+    string getNomMatiere() const;
     double getCoef() const;
     int getIdEnseignant() const;
-
-    void setIdMatiere(const std::string& idMatiere);
-    void setNomMatiere(const std::string& nomMatiere);
-    void setCoef(double coef);
-    void setIdEnseignant(int idEnseignant);
-
-    friend std::ostream& operator<<(std::ostream& os, const Matiere& m);
+    void setIdMatiere(string);
+    void setNomMatiere(string);
+    void setCoef(double);
+    void setIdEnseignant(int);
+    friend ostream& operator<<(ostream& os, const Matiere& m);
 };
-
 #endif

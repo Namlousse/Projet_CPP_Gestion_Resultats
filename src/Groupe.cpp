@@ -64,8 +64,6 @@ void Groupe::ajouterEtudiant(Etudiant e) {
     etudiants.push_back(e);
     }
 ostream& operator<<(ostream& os, const Groupe& g) {
-    os << "Groupe " << g.idGroupe << " | " << g.niveau << " | " << g.diplome
-       << " | " << g.specialite << " | Numero: " << g.numGroupe
-       << " | Modules: " << g.modules.size() << " | Etudiants: " << g.etudiants.size();
+    os << "Groupe " << g.idGroupe << " | " << g.niveau << " | " << g.diplome<< " | " << g.specialite << " | Numero: " << g.numGroupe<< " | Modules: " << g.modules.size() << " | Etudiants: " << g.etudiants.size();
     return os;
 }
