@@ -1,41 +1,26 @@
 #ifndef NOTE_H
 #define NOTE_H
-
-#include <iostream>
 #include <string>
-
-enum class TypeNote {
-    DS,
-    TP,
-    Examen
-};
-
-const double COEF_DS = 0.3;
-const double COEF_TP = 0.2;
-const double COEF_EXAMEN = 0.5;
+#include <iostream>
+using namespace std;
 
 class Note {
 private:
-    std::string idMatiere;
+    string idMatiere;
     int numInscription;
     double valeur;
-    TypeNote type;
-
+    string type; // DS, TP ou Examen
 public:
     Note();
-    Note(const std::string& idMatiere, int numInscription, double valeur, TypeNote type);
-
-    std::string getIdMatiere() const;
+    Note(string idMatiere, int numInscription, double valeur, string type);
+    string getIdMatiere() const;
     int getNumInscription() const;
     double getValeur() const;
-    TypeNote getType() const;
-
-    void setIdMatiere(const std::string& idMatiere);
-    void setNumInscription(int numInscription);
+    string getType() const;
+    void setIdMatiere(string id);
+    void setNumInscription(int numero);
     void setValeur(double valeur);
-    void setType(TypeNote type);
-
-    friend std::ostream& operator<<(std::ostream& os, const Note& n);
+    void setType(string type);
+    friend ostream& operator<<(ostream& os, const Note& n);
 };
-
 #endif
