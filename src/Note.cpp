@@ -1,5 +1,8 @@
 #include "Note.h"
 #include <stdexcept>
+#include <string>
+#include <iostream>
+using namespace std;
 Note::Note() : idMatiere("MAT0"), numInscription(1), valeur(0), type("DS") {}
 
 Note::Note(string id, int numero, double v, string t) : Note() {

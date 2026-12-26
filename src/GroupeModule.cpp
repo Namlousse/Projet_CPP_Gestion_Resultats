@@ -1,5 +1,10 @@
-#include "GroupeModule.h"
+#include <string>
+#include <vector>
+#include <iostream>
+#include "Matiere.h"
+
 #include <stdexcept>
+using namespace std;
 GroupeModule::GroupeModule() : idGM("GM0"), nomGM("Module par defaut"), coefGM(1), matieres(1, Matiere()) {}
 
 GroupeModule::GroupeModule(string id, string nom, double c, vector<Matiere> liste) : GroupeModule() {
