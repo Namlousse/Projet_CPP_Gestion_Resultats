@@ -1,34 +1,28 @@
 #ifndef GROUPEMODULE_H
 #define GROUPEMODULE_H
-
-#include "Matiere.h"
-#include <iostream>
 #include <string>
 #include <vector>
+#include <iostream>
+#include "Matiere.h"
+using namespace std;
 
 class GroupeModule {
 private:
-    std::string idGM;
-    std::string nomGM;
+    string idGM, nomGM;
     double coefGM;
-    std::vector<Matiere> matieres;
-
+    vector<Matiere> matieres;
 public:
     GroupeModule();
-    GroupeModule(const std::string& idGM, const std::string& nomGM,
-                 double coefGM, const std::vector<Matiere>& matieres);
-
-    std::string getIdGM() const;
-    std::string getNomGM() const;
+    GroupeModule(string idGM, string nomGM, double coefGM, vector<Matiere> matieres);
+    string getIdGM() const;
+    string getNomGM() const;
     double getCoefGM() const;
-    const std::vector<Matiere>& getMatieres() const;
-
-    void setIdGM(const std::string& idGM);
-    void setNomGM(const std::string& nomGM);
+    vector<Matiere> getMatieres() const;
+    void setIdGM(string idGM);
+    void setNomGM(string nomGM);
     void setCoefGM(double coefGM);
-    void setMatieres(const std::vector<Matiere>& matieres);
-
-    friend std::ostream& operator<<(std::ostream& os, const GroupeModule& gm);
+    void setMatieres(vector<Matiere> matieres);
+    void ajouterMatiere(Matiere m);
+    friend ostream& operator<<(ostream& os, const GroupeModule& gm);
 };
-
 #endif
