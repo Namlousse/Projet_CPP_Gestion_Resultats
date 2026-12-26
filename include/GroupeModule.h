@@ -21,6 +21,7 @@ public:
     void setIdGM(string idGM);
     void setNomGM(string nomGM);
     void setCoefGM(double coefGM);
+
     void setMatieres(vector<Matiere> matieres);
     void ajouterMatiere(Matiere m);
     friend ostream& operator<<(ostream& os, const GroupeModule& gm);
